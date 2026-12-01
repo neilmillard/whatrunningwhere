@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b33920fc78e1a4d7b0d3b7fd9f12fef8",
+    "content-hash": "6706d0b755e121e96d631fc1d6efc9e5",
     "packages": [
         {
             "name": "cakephp/chronos",
@@ -839,30 +839,36 @@
         },
         {
             "name": "nikic/php-parser",
-            "version": "v4.19.5",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "51bd93cc741b7fc3d63d20b6bdcd99fdaa359837"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/51bd93cc741b7fc3d63d20b6bdcd99fdaa359837",
-                "reference": "51bd93cc741b7fc3d63d20b6bdcd99fdaa359837",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
+                "ext-json": "*",
                 "ext-tokenizer": "*",
-                "php": ">=7.1"
+                "php": ">=7.4"
             },
             "require-dev": {
                 "ircmaxell/php-yacc": "^0.0.7",
-                "phpunit/phpunit": "^7.0 || ^8.0 || ^9.0"
+                "phpunit/phpunit": "^9.0"
             },
             "bin": [
                 "bin/php-parse"
             ],
             "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "5.x-dev"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "PhpParser\\": "lib/PhpParser"
@@ -884,9 +890,9 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v4.19.5"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2025-12-06T11:45:25+00:00"
+            "time": "2026-11-28T17:47:43+00:00"
         },
         {
             "name": "php-di/invoker",
@@ -3101,27 +3107,27 @@
     "packages-dev": [
         {
             "name": "adriansuter/php-autoload-override",
-            "version": "1.5",
+            "version": "2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/adriansuter/php-autoload-override.git",
-                "reference": "e9607d6f9f05975cd820c42bae6eddd017c16d8a"
+                "reference": "5aabea219c9be238d3a001b0d84fbea0069c7bc2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/adriansuter/php-autoload-override/zipball/e9607d6f9f05975cd820c42bae6eddd017c16d8a",
-                "reference": "e9607d6f9f05975cd820c42bae6eddd017c16d8a",
+                "url": "https://api.github.com/repos/adriansuter/php-autoload-override/zipball/5aabea219c9be238d3a001b0d84fbea0069c7bc2",
+                "reference": "5aabea219c9be238d3a001b0d84fbea0069c7bc2",
                 "shasum": ""
             },
             "require": {
-                "nikic/php-parser": "^4.4",
-                "php": "^7.3 || ^8.0"
+                "nikic/php-parser": "^5",
+                "php": "^8.2"
             },
             "require-dev": {
-                "phpspec/prophecy-phpunit": "^2.0",
-                "phpstan/phpstan": "^1.12",
-                "phpunit/phpunit": "^9.6",
-                "squizlabs/php_codesniffer": "^3.10"
+                "phpspec/prophecy-phpunit": "^2",
+                "phpstan/phpstan": "^2",
+                "phpunit/phpunit": "^11 | ^12 | ^13",
+                "squizlabs/php_codesniffer": "^3.7 | ^4"
             },
             "type": "library",
             "autoload": {
@@ -3148,9 +3154,9 @@
             ],
             "support": {
                 "issues": "https://github.com/adriansuter/php-autoload-override/issues",
-                "source": "https://github.com/adriansuter/php-autoload-override/tree/1.5"
+                "source": "https://github.com/adriansuter/php-autoload-override/tree/2.2"
             },
-            "time": "2024-11-03T11:16:23+00:00"
+            "time": "2026-11-24T15:35:04+00:00"
         },
         {
             "name": "doctrine/deprecations",
